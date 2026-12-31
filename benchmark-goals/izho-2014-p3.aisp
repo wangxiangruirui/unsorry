@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜izho-2014-p3
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/izho-2014-p3.lean
-  sha≜∅
-  aff≜-20
+  sha≜85d26105c44cc902f2ba3c5b8aeaeee7053fda7570c1e35410f14b0a7354f7e7
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

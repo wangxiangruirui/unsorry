@@ -1,0 +1,8 @@
+𝔸5.1.lemma.85d26105c44c@2026-12-31
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜85d26105c44cc902f2ba3c5b8aeaeee7053fda7570c1e35410f14b0a7354f7e7; goal≜izho-2014-p3; name≜izho_2014_p3}
+⟦Σ:Source⟧{src≜benchmark-goals/izho-2014-p3.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜45}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
