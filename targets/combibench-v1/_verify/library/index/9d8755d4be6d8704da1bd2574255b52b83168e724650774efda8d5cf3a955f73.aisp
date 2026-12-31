@@ -1,0 +1,8 @@
+𝔸5.1.lemma.9d8755d4be6d@2026-12-31
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜9d8755d4be6d8704da1bd2574255b52b83168e724650774efda8d5cf3a955f73; goal≜hackmath-6; name≜hackmath_6}
+⟦Σ:Source⟧{src≜benchmark-goals/hackmath-6.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜40}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
