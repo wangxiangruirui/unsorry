@@ -1,0 +1,8 @@
+𝔸5.1.lemma.381945bac3dc@2026-12-31
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜381945bac3dc0ce8580345cfd1aa828c77a74b1e00c342b0b099987a7b66625f; goal≜amc12a-2013-p8; name≜amc12a_2013_p8}
+⟦Σ:Source⟧{src≜benchmark-goals/amc12a-2013-p8.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜32}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
