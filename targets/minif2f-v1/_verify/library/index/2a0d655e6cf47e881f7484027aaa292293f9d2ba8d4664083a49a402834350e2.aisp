@@ -1,0 +1,8 @@
+𝔸5.1.lemma.2a0d655e6cf4@2026-12-31
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜2a0d655e6cf47e881f7484027aaa292293f9d2ba8d4664083a49a402834350e2; goal≜mathd-algebra-69; name≜mathd_algebra_69}
+⟦Σ:Source⟧{src≜benchmark-goals/mathd-algebra-69.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜35}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
