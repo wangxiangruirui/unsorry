@@ -3,7 +3,7 @@
 ⟦Ω:Goal⟧{
   id≜imosl-2015-c6
   phase≜prove
-  status≜open
+  status≜proved
   difficulty≜4
 }
 ⟦Σ:Source⟧{
@@ -14,7 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜benchmark-goals/imosl-2015-c6.lean
-  sha≜∅
-  aff≜-20
+  sha≜201650f8b32999a7cdb5296eec4e6a62490205bc8335cd316d3514ef3503f9db
+  aff≜-19
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
