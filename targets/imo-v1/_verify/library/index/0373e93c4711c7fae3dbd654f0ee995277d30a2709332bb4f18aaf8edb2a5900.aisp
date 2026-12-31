@@ -1,0 +1,8 @@
+𝔸5.1.lemma.0373e93c4711@2026-12-31
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜0373e93c4711c7fae3dbd654f0ee995277d30a2709332bb4f18aaf8edb2a5900; goal≜imo2021p5; name≜imo2021p5}
+⟦Σ:Source⟧{src≜goals/imo2021p5.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜200}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
