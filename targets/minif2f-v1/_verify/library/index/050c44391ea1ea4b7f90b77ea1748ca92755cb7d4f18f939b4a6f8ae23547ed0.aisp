@@ -1,0 +1,8 @@
+𝔸5.1.lemma.050c44391ea1@2026-12-31
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜050c44391ea1ea4b7f90b77ea1748ca92755cb7d4f18f939b4a6f8ae23547ed0; goal≜mathd-numbertheory-629; name≜mathd_numbertheory_629}
+⟦Σ:Source⟧{src≜benchmark-goals/mathd-numbertheory-629.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜35}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
