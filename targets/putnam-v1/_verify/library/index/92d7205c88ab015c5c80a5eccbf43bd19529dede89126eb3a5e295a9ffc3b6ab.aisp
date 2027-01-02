@@ -1,0 +1,8 @@
+𝔸5.1.lemma.92d7205c88ab@2027-01-02
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜92d7205c88ab015c5c80a5eccbf43bd19529dede89126eb3a5e295a9ffc3b6ab; goal≜putnam-2002-b3; name≜putnam_2002_b3}
+⟦Σ:Source⟧{src≜benchmark-goals/putnam-2002-b3.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜53}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
