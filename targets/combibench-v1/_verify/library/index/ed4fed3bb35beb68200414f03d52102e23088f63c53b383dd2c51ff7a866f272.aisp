@@ -1,0 +1,8 @@
+𝔸5.1.lemma.ed4fed3bb35b@2027-01-02
+γ≔unsorry.lemma.index
+⟦Ω:Lemma⟧{sha≜ed4fed3bb35beb68200414f03d52102e23088f63c53b383dd2c51ff7a866f272; goal≜imosl-2011-c6; name≜imosl_2011_c6}
+⟦Σ:Source⟧{src≜benchmark-goals/imosl-2011-c6.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜wangxiangruirui; agent≜antigravity-swarm; provider≜gemini; model≜gemini-neon; effort≜xhigh; attempts≜1; solve_s≜130}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
